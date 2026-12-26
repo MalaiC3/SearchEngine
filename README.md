@@ -123,7 +123,7 @@ SearchEngine/
 
 ```bash
 # 1. Clone โปรเจกต์
-git clone https://github.com/Pisit-auu/SearchEngine.git
+git clone https://github.com/MalaiC3/SearchEngine.git
 cd SearchEngine
 
 # 2. สร้าง virtual environment (.venv อยู่ใน .gitignore แล้ว)
